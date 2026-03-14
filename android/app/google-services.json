@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "288750040099",
+    "project_id": "sss-stars",
+    "storage_bucket": "sss-stars.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:288750040099:android:37d255fc617bebc3c0ed96",
+        "android_client_info": {
+          "package_name": "com.example.sss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCElFSkt0p8JsuVuGi0czTReFgmzz1lwzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
